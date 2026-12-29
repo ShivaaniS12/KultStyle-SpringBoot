@@ -115,7 +115,7 @@ body {
 .hero {
     height: 420px;
     background-image:
-        url("/Kultstyle/assets/images/hero-fashion.jpg");
+        url("/assets/images/hero-fashion.jpg");
 
     background-size: cover;
     background-position: center;
@@ -254,8 +254,7 @@ body {
     background-image:
         linear-gradient(rgba(0,0,0,0.35),
         rgba(0,0,0,0.35)),
-        url("/Kultstyle/assets/images/shop-banner.jpg");
-
+       url("/assets/images/shop-banner.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
